@@ -139,3 +139,9 @@ Every blank column above is something the county doesn't publish today. The dash
 - All 60 "Total Expenses" lines printed in FY2024 to FY2027 match the page's spending for that block.
 - Money committed in one year and paid the next counts in the year it was committed, matching the county. The FY2026 payment for the Hardy Elementary sign is an example.
 - No outcome data exists. Every gift shows "Not tracked" except voided gifts and the Kingship Chess Group gift, which the audit found had no documentation.
+
+## County debt page
+
+`debt.html` reads `data/debt/`, which the build script makes from Finance's yearly "Debt Service Schedules" PDF.
+Finance could make it fully automatic by posting the same schedule as a spreadsheet at a stable link, with one
+row per maturity: bond series, part (county, schools, WWTA), due date, rate and principal.

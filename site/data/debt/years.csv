@@ -1,0 +1,41 @@
+fiscal_year,year_end,owed_june30,principal,interest,total,wwta,hcs,status,source_label,source_url
+2016,2016-06-30,245030000,,,,,,past,"FY2025 annual financial report, Schedule IX",https://www.hamiltontn.gov/PDF/CAFR/2025/FY%202025%20ACFR.pdf
+2017,2017-06-30,220635000,,,,,,past,"FY2025 annual financial report, Schedule IX",https://www.hamiltontn.gov/PDF/CAFR/2025/FY%202025%20ACFR.pdf
+2018,2018-06-30,360180000,,,,,,past,"FY2025 annual financial report, Schedule IX",https://www.hamiltontn.gov/PDF/CAFR/2025/FY%202025%20ACFR.pdf
+2019,2019-06-30,324425000,,,,,,past,"FY2025 annual financial report, Schedule IX",https://www.hamiltontn.gov/PDF/CAFR/2025/FY%202025%20ACFR.pdf
+2020,2020-06-30,290345000,,,,,,past,"FY2025 annual financial report, Schedule IX",https://www.hamiltontn.gov/PDF/CAFR/2025/FY%202025%20ACFR.pdf
+2021,2021-06-30,299920000,,,,,,past,"FY2025 annual financial report, Schedule IX",https://www.hamiltontn.gov/PDF/CAFR/2025/FY%202025%20ACFR.pdf
+2022,2022-06-30,339520000,,,,,,past,"FY2025 annual financial report, Schedule IX",https://www.hamiltontn.gov/PDF/CAFR/2025/FY%202025%20ACFR.pdf
+2023,2023-06-30,303435000,,,,,,past,"FY2025 annual financial report, Schedule IX",https://www.hamiltontn.gov/PDF/CAFR/2025/FY%202025%20ACFR.pdf
+2024,2024-06-30,270250000,,,,,,past,"FY2025 annual financial report, Schedule IX",https://www.hamiltontn.gov/PDF/CAFR/2025/FY%202025%20ACFR.pdf
+2025,2025-06-30,475500000,31320000,17212308,48532308,,,past,"FY2025 annual financial report, Schedule IX and Debt Service Fund, p. C-6",https://www.hamiltontn.gov/PDF/CAFR/2025/FY%202025%20ACFR.pdf
+2026,2026-06-30,439045000,36455000,22631550,59086550,,,past,"County debt service schedules, FY2026",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202026.pdf
+2027,2027-06-30,401575000,37470000,20794300,58264300,1921150,772280,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2028,2028-06-30,367700000,33875000,18905925,52780925,1923275,743675,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2029,2029-06-30,336750000,30950000,17196300,48146300,1918025,715069,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2030,2030-06-30,304980000,31770000,15632300,47402300,1920900,686207,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2031,2031-06-30,276185000,28795000,14026300,42821300,1731150,657615,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2032,2032-06-30,246850000,29335000,12601350,41936350,1400200,629022,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2033,2033-06-30,216655000,30195000,11176900,41371900,1400950,600173,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2034,2034-06-30,196760000,19895000,9772550,29667550,1395725,0,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2035,2035-06-30,176010000,20750000,8917700,29667700,1394525,0,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2036,2036-06-30,154355000,21655000,8024250,29679250,1402100,0,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2037,2037-06-30,135125000,19230000,7090275,26320275,1398250,0,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2038,2038-06-30,121940000,13185000,6351800,19536800,1398300,0,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2039,2039-06-30,108090000,13850000,5681050,19531050,1396925,0,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2040,2040-06-30,93535000,14555000,4976325,19531325,1394325,0,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2041,2041-06-30,78235000,15300000,4235675,19535675,1400300,0,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2042,2042-06-30,62155000,16080000,3457025,19537025,1399525,0,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2043,2043-06-30,45260000,16895000,2638700,19533700,1397200,0,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2044,2044-06-30,27505000,17755000,1778825,19533825,1398325,0,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2045,2045-06-30,8845000,18660000,875075,19535075,1397700,0,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2046,2046-06-30,7835000,1010000,390200,1400200,1400200,0,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2047,2047-06-30,6785000,1050000,345825,1395825,1395825,0,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2048,2048-06-30,5690000,1095000,299575,1394575,1394575,0,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2049,2049-06-30,4545000,1145000,251325,1396325,1396325,0,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2050,2050-06-30,3345000,1200000,200750,1400750,1400750,0,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2051,2051-06-30,2095000,1250000,147850,1397850,1397850,0,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2052,2052-06-30,1610000,485000,92625,577625,577625,0,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2053,2053-06-30,1100000,510000,67750,577750,577750,0,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2054,2054-06-30,565000,535000,41625,576625,576625,0,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf
+2055,2055-06-30,0,565000,14125,579125,579125,0,scheduled,"County debt service schedules, FY2027",https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf

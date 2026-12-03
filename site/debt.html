@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What Hamilton County Owes</title>
+  <meta name="description" content="Every bond Hamilton County is still paying off, what it paid for, what is left, and the interest still to come. Built from the county's own debt schedules and annual financial reports.">
+
+  <!-- Link previews (Facebook, iMessage, Slack, X). Update the domain if the page moves. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Chattanooga Mapped">
+  <meta property="og:url" content="https://commission.chattanoogamapped.com/debt.html">
+  <meta property="og:title" content="What Hamilton County Owes">
+  <meta property="og:description" content="Every bond the county is still paying off, what it paid for, what is left, and the interest still to come. Built from the county's own records.">
+  <meta property="og:image" content="https://commission.chattanoogamapped.com/og-debt.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Hamilton County's yearly bond payments, principal and interest, from 2025 through 2055.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="debt.css">
+</head>
+<body>
+  <div class="page viz-root">
+
+    <div class="topbar">
+      <p class="eyebrow" id="jurisdiction"></p>
+      <div class="theme-toggle" role="group" aria-label="Color theme">
+        <button type="button" data-set-theme="light" aria-pressed="false">
+          <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <circle cx="8" cy="8" r="3"/>
+            <path d="M8 1v1.5M8 13.5V15M1 8h1.5M13.5 8H15M3 3l1 1M12 12l1 1M3 13l1-1M12 4l1-1"/>
+          </svg>
+          Light
+        </button>
+        <button type="button" data-set-theme="dark" aria-pressed="false">
+          <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+            <path d="M13.5 9.5A5.5 5.5 0 0 1 6.5 2.5a5.5 5.5 0 1 0 7 7z"/>
+          </svg>
+          Dark
+        </button>
+      </div>
+    </div>
+
+    <nav class="sitenav" aria-label="Pages">
+      <a href="./">Commissioner spending</a>
+      <a href="debt.html" aria-current="page">County debt</a>
+    </nav>
+
+    <p class="notice" id="notice" hidden></p>
+
+    <header class="masthead">
+      <h1>What Hamilton County Owes</h1>
+      <p class="lede" id="lede"></p>
+    </header>
+
+    <section aria-labelledby="h-summary">
+      <h2 id="h-summary" class="visually-hidden">Summary</h2>
+      <div class="tiles" id="tiles"></div>
+    </section>
+
+    <section aria-labelledby="h-years">
+      <div class="section-head">
+        <div>
+          <h2 id="h-years">By year</h2>
+          <p class="hint" id="years-hint"></p>
+        </div>
+        <div class="chart-controls">
+          <div class="segmented" role="group" aria-label="Show">
+            <button type="button" data-view="payments" aria-pressed="true">Payments</button>
+            <button type="button" data-view="owed" aria-pressed="false">Still owed</button>
+          </div>
+          <button type="button" class="link" id="years-toggle" aria-pressed="false">Show as table</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="chart" id="years-chart"></div>
+        <table class="years-table" id="years-table" hidden></table>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-bonds">
+      <div class="section-head">
+        <h2 id="h-bonds">Each bond</h2>
+        <p class="hint">Select a bond to see its parts and payments.</p>
+      </div>
+      <div class="card">
+        <table class="bonds" id="bonds"></table>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-projects">
+      <div class="section-head">
+        <div>
+          <h2 id="h-projects">The 2024 school bond, before and after the vote</h2>
+          <p class="hint prose">
+            On Aug 14, 2024 the commission voted unanimously to borrow up to $260 million
+            (<a id="res-824-9" target="_blank" rel="noopener">Resolution 824-9</a>). The project list attached to it said
+            “subject to county commission approval on a project by project basis.” In November 2024 the school board
+            approved its own Phase One plan. Under a 2004 agreement
+            (<a href="http://resolutions.hamiltontn.gov/resolutions/2004/504-17.pdf" target="_blank" rel="noopener">Resolution 504-17</a>),
+            the school board picks school projects and the commission votes the money.
+          </p>
+        </div>
+      </div>
+      <div class="card">
+        <table class="projects" id="projects"></table>
+      </div>
+    </section>
+
+    <section aria-labelledby="h-holders" class="prose-section">
+      <h2 id="h-holders">Who gets the interest</h2>
+      <p>The county sells each bond issue to an underwriter, usually by competitive bid, and the underwriter resells
+        the bonds to investors. Most buyers are bond funds, banks, insurers and people in high tax brackets, because the
+        interest is free of federal income tax. Ownership is held through a central depository, so the county pays a
+        paying agent and keeps no list of owners.</p>
+      <p>Each issue's official statement and trading record is public on
+        <a href="https://emma.msrb.org/" target="_blank" rel="noopener">EMMA</a>, the municipal bond market's disclosure site.</p>
+    </section>
+
+    <footer class="about">
+      <h2>About this data</h2>
+      <p id="about-schedule"></p>
+      <p>Balances before then come from the county's annual financial reports. What each bond paid for comes from those
+        reports and the commission's bond resolutions.</p>
+      <p>This page covers the county's general obligation bonds, which county taxes repay. Leases and software
+        subscriptions are left out.</p>
+      <h3>Sources</h3>
+      <ul id="sources"></ul>
+      <h3>Download the data</h3>
+      <ul id="downloads"></ul>
+    </footer>
+
+    <p class="credit" id="credit" hidden></p>
+  </div>
+
+  <div class="tooltip viz-root" id="tooltip" role="status" hidden></div>
+  <script src="debt.js"></script>
+</body>
+</html>

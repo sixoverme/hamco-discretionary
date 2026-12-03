@@ -44,3 +44,6 @@ python3 -I scripts/fetch_resolutions.py "$(date -d '-12 months' +%Y-%m-01)" \
   || echo "Resolution search unavailable; using the saved copy"
 
 python3 -I scripts/build_data.py
+
+# County debt page. A failure here keeps the published debt data and never blocks the spending data.
+scripts/refresh_debt.sh || echo "Debt schedule check failed; keeping the published debt data"

@@ -142,6 +142,33 @@ a { color: var(--link); }
 
 .topbar .eyebrow { margin: 0; }
 
+/* Page links shared by the spending and debt pages. */
+
+.sitenav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  margin: 0 0 18px;
+  border-bottom: 1px solid var(--grid);
+  font-size: 14px;
+}
+
+.sitenav a {
+  padding: 6px 0 8px;
+  margin-bottom: -1px;
+  color: var(--text-secondary);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+
+.sitenav a:hover { color: var(--text-primary); }
+
+.sitenav a[aria-current="page"] {
+  color: var(--text-primary);
+  font-weight: 600;
+  border-bottom-color: var(--series-1);
+}
+
 .theme-toggle {
   display: inline-flex;
   gap: 2px;

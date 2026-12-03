@@ -1,0 +1,162 @@
+/* County debt page. Builds on styles.css. */
+
+.s-principal { background: var(--series-1); }
+.s-interest { background: var(--series-2); }
+.s-owed { background: var(--series-1); }
+
+.chart-controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.segmented {
+  display: inline-flex;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid var(--axis);
+  border-radius: 8px;
+  background: var(--surface-1);
+}
+
+.segmented button {
+  min-height: 32px;
+  padding: 4px 12px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.segmented button:hover { color: var(--text-primary); }
+
+.segmented button[aria-pressed="true"] {
+  background: var(--surface-2);
+  color: var(--text-primary);
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px var(--grid);
+}
+
+.hint.prose { max-width: 75ch; margin-top: 4px; font-size: 14px; color: var(--text-secondary); }
+
+.chart .era { fill: var(--text-muted); font-size: 12px; }
+.chart .divider { stroke: var(--axis); stroke-width: 1; stroke-dasharray: 3 3; }
+.chart .total-label.strong { fill: var(--text-primary); font-weight: 620; }
+
+/* Bonds */
+
+.bonds .b-name { font-weight: 560; white-space: nowrap; }
+.bonds .b-sold { white-space: nowrap; }
+.bonds .b-what { max-width: 46ch; color: var(--text-secondary); }
+.bonds .chevron {
+  display: inline-block;
+  width: 1em;
+  color: var(--text-muted);
+  transition: transform 120ms ease;
+}
+.bonds tr[aria-expanded="true"] .chevron { transform: rotate(90deg); }
+
+.record table { font-size: 13px; background: transparent; }
+.record table td, .record table th { padding: 6px 8px; }
+.record table td:first-child, .record table th:first-child { padding-left: 0; }
+.record .schedule-wrap { max-height: 280px; overflow: auto; }
+.bonds .record-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); }
+.record .record-wide { grid-column: 1 / -1; }
+.record .table-scroll { overflow-x: auto; }
+
+tfoot td { border-top: 1px solid var(--axis); border-bottom: 0; }
+
+/* 2024 projects */
+
+.projects .p-up { color: var(--text-primary); font-weight: 600; }
+.projects .p-note { color: var(--text-secondary); font-size: 13px; max-width: 48ch; }
+.projects tr.p-county td { color: var(--text-muted); }
+
+.prose-section { max-width: 80ch; }
+.prose-section h2 { margin-bottom: 8px; }
+.prose-section p { margin: 0 0 10px; color: var(--text-secondary); }
+
+@media (max-width: 640px) {
+  .chart-controls { width: 100%; justify-content: space-between; }
+
+  .bonds, .bonds > thead, .bonds > tbody,
+  .projects, .projects > tbody { display: block; }
+
+  .bonds > thead, .projects > thead {
+    position: absolute;
+    width: 1px; height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+
+  .bonds tr.row {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "name owed"
+      "what what"
+      "borrowed interest"
+      "sold paid";
+    gap: 4px 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--grid);
+  }
+
+  .bonds tr.row td { display: block; padding: 0; border: 0; background: none; }
+  .b-name { grid-area: name; }
+  .b-owed { grid-area: owed; }
+  .b-what { grid-area: what; }
+  .b-borrowed { grid-area: borrowed; text-align: left; }
+  .b-interest { grid-area: interest; }
+  .b-sold { grid-area: sold; }
+  .b-paid { grid-area: paid; }
+  .b-borrowed, .b-interest, .b-sold, .b-paid { font-size: 13px; color: var(--text-secondary); }
+  .b-owed::before, .b-borrowed::before, .b-interest::before, .b-sold::before, .b-paid::before { color: var(--text-muted); font-size: 13px; }
+  .b-owed::before { content: "Owed "; }
+  .b-borrowed::before { content: "Borrowed "; }
+  .b-interest::before { content: "Interest to come "; }
+  .b-sold::before { content: "Sold "; }
+  .b-paid::before { content: "Paid off "; }
+  .b-paid, .b-interest { text-align: right; }
+
+  .bonds tr.record { display: block; border-bottom: 1px solid var(--grid); }
+
+  .bonds tfoot, .projects tfoot { display: block; }
+  .bonds tfoot tr { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; padding: 12px 0 4px; border-top: 1px solid var(--axis); }
+  .bonds tfoot td, .projects tfoot td { display: block; padding: 0; border: 0; text-align: left; }
+  .bonds tfoot .b-empty { display: none; }
+  .bonds tfoot td:first-child { flex-basis: 100%; }
+  .projects tfoot tr { display: block; padding: 10px 0 4px; }
+
+  .projects tr {
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    grid-template-areas:
+      "name was now"
+      "note note note";
+    gap: 2px 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--grid);
+  }
+
+  .projects td { display: block; padding: 0; border: 0; }
+  .p-name { grid-area: name; }
+  .p-was { grid-area: was; }
+  .p-now { grid-area: now; }
+  .p-note { grid-area: note; }
+  .p-was::before { content: "Aug "; color: var(--text-muted); font-size: 12px; }
+  .p-now::before { content: "Nov "; color: var(--text-muted); font-size: 12px; }
+  .p-was:empty::before, .p-now:empty::before { content: none; }
+  .bonds .record-grid { grid-template-columns: minmax(0, 1fr); }
+
+  /* Tables inside a bond's detail stay tables. */
+  .bonds .record table td, .bonds .record table th { display: table-cell; padding: 6px 8px; border-bottom: 1px solid var(--grid); }
+  .bonds .record table td:first-child, .bonds .record table th:first-child { padding-left: 0; }
+  .bonds .record table th { border-bottom-color: var(--axis); }
+}
+
+/* Bars sit above their hit areas; let the pointer reach the hit area. */
+.chart g.col { pointer-events: none; }

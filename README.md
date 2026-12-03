@@ -26,6 +26,16 @@ Run it by hand from the Actions tab. The "check only" option re-reads every PDF 
 - `data/resolution_matches.csv` holds the few matches made by hand, each with its evidence.
 - `scripts/new_lines.py` lists spending lines that are new since the last publish.
 
+## County debt page
+
+`site/debt.html` shows every bond the county is still repaying, from the Finance Division's yearly debt service schedule.
+
+- `scripts/refresh_debt.sh` runs at the end of the daily refresh. It downloads this year's and next year's schedule into `raw/debt/` and rebuilds `site/data/debt/`. A failure there never blocks the spending data.
+- `scripts/build_debt.py` uses the newest schedule that passes its checks. Each maturity must match the principal printed beside it, each bond its printed subtotal, the bonds the printed totals, and coupon interest the county's interest for every year. A scanned or reformatted schedule fails and leaves the published data as it was. The FY2026 schedule is a scan, kept in `raw/debt/pdf/` for the record.
+- `data/debt_sales.csv` says what each bond sale paid for, with its resolution and sources. A new sale shows "Not yet described" until it gets a row.
+- `data/debt_history.csv` holds balances and payments from before the first readable schedule, from the annual financial reports.
+- `data/debt_projects_2024.csv` holds the 2024 school bond list, proposed and as the school board planned it, from the county auditor's January 2025 report.
+
 ## Preview locally
 
 ```bash

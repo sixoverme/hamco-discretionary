@@ -1,0 +1,34 @@
+{
+  "schedule_fy": 2027,
+  "as_of": "2026-06-30",
+  "source_url": "https://www.hamiltontn.gov/PDF/Finance/Docs/Debt%20Service%20Schedules%20-%20FY%202027.pdf",
+  "owed": {
+    "principal": 439045000,
+    "interest": 175984275,
+    "total": 615029275,
+    "final_fy": 2055
+  },
+  "due": {
+    "principal": 37470000,
+    "interest": 20794300,
+    "total": 58264300,
+    "repaid_by_wwta": 1921150,
+    "repaid_by_schools": 772280,
+    "net": 55570870
+  },
+  "reimbursed": {
+    "wwta": {
+      "principal": 23760000,
+      "interest": 15925500,
+      "total": 39685500,
+      "final_fy": 2055
+    },
+    "hcs": {
+      "principal": 4003465,
+      "interest": 800576,
+      "total": 4804041,
+      "final_fy": 2033
+    }
+  },
+  "paid_last_fy": 36455000
+}
