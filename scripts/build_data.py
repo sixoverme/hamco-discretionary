@@ -185,6 +185,19 @@ def shares_in(text):
     return list(out.items())
 
 
+# "($2,500.00) AS ALLOTTED TO DISTRICT TEN": each district's own share of a split resolution.
+ALLOTTED = re.compile(r"\(\$\s*([\d,]+(?:\.\d\d)?)\)\s*AS ALLOTTED TO DISTRICT (\d+|[A-Z]+)")
+
+
+def allotments_in(text):
+    out = {}
+    for amount, w in ALLOTTED.findall(text):
+        d = int(w) if w.isdigit() else NUMBER_WORDS.get(w)
+        if d and 1 <= d <= 11:
+            out[d] = out.get(d, 0.0) + float(amount.replace(",", ""))
+    return out if len(out) > 1 else {}
+
+
 def districts_in(text):
     found = set()
     for m in re.finditer(r"DISTRICTS?\b(?=(.{0,90}))", text):
@@ -237,6 +250,7 @@ def parse_resolutions():
             "res": res_no, "date": r["date"], "pdf": r["pdf_url"],
             "districts": districts, "amounts": amounts, "names": names,
             "shares": shares_in(text),
+            "allotted": allotments_in(text),
             "total": bool(re.search(r"TOTAL|UP TO|NOT TO EXCEED", text)),
             "compact": compact(text), "words": set(norm(text + " " + said).split()),
             "purpose": stated_purpose(said),
@@ -321,6 +335,9 @@ def match_resolutions(gifts, resolutions):
             project = sum(any(w in x for x in r["words"]) for w in what) / len(what) if what else 0.0
             amounts = set(share[1]) | {sum(share[1])} if share else r["amounts"]
             slot = (r["res"],) + ((share[0],) if share else (d,) if len(r["districts"]) > 1 and not r["total"] else ())
+            if not share and d in r["allotted"]:
+                # A resolution split by district: this district's gift can only use its own share.
+                amounts, slot = {r["allotted"][d]}, (r["res"], d)
             rank = (name >= 0.95, start <= r["date"] <= f"{fy}-06-30", project, round(name, 2), r["date"])
             cands[g["gift_id"]].append({"r": r, "amounts": amounts, "slot": slot, "rank": rank})
     for c in cands.values():
